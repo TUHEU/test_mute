@@ -1,0 +1,8 @@
+Place the MySQL connector JAR file in this folder.
+
+Download from: https://dev.mysql.com/downloads/connector/j/
+Choose: Platform Independent → ZIP
+Extract and copy: mysql-connector-j-9.6.0.jar (or similar) into this lib/ folder.
+
+The file you need is already shown in your IntelliJ screenshot as:
+  mysql-connector-j-9.6.0
